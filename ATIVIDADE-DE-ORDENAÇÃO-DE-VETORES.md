@@ -1,4 +1,3 @@
-ATIVIDADE DE ORDENAÇÃO DE VETORES - DISCIPLINA DE ESTRUTURA DE DADOS
 Faça um programa que avalia os seguintes métodos de ordenação no sentido do tempo usado para ordenação.
 
 * Insertion sort
